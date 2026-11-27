@@ -3,6 +3,8 @@
 **受 Claude Projects 启发，为 Google Antigravity 打造的项目讨论串与项目空间（Project Hub）插件。**  
 Inspired by Claude Projects, Threads for Antigravity brings shared project memory, a dedicated Coordinator chat, and multi-thread collaboration to Google Antigravity.
 
+当前发布面向 **macOS**。
+
 中文 · [English](README.en.md)
 
 ---
@@ -22,10 +24,24 @@ Inspired by Claude Projects, Threads for Antigravity brings shared project memor
 
 ---
 
+## 界面截图
+
+截图使用「文档站改版」演示项目。
+
+### 项目总览
+
+<img src="docs/images/project-overview.png" width="520" alt="项目总览显示协调者、置顶的专题对话及各对话分工">
+
+### 共享记忆与项目说明
+
+![左侧为共享记忆，右侧为项目说明。两边都显示自动共享状态与关键文件入口](docs/images/shared-context.png)
+
+---
+
 ## 安装与启动
 
 ### 环境要求
-- 已安装的 **Google Antigravity** 桌面端
+- **macOS** 上的 **Google Antigravity** 桌面端
 - **Node.js 22.5 或更高版本**（依赖内置 `node:sqlite` 模块）
 
 ### 一键安装
@@ -73,7 +89,7 @@ node install.mjs
 
 ```text
 threads-for-antigravity/
-├── install.mjs                              # 零依赖跨平台安装 / 卸载脚本
+├── install.mjs                              # 零依赖安装 / 卸载脚本
 ├── LICENSE                                  # MIT 许可证
 ├── README.md / README.en.md                 # 中英文说明文档
 └── plugins/

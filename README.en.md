@@ -3,6 +3,8 @@
 **Inspired by Claude Projects, Threads for Antigravity brings shared project memory, a dedicated Coordinator chat, and multi-thread collaboration to Google Antigravity.**  
 受 Claude Projects 启发，为 Google Antigravity 打造的项目讨论串与项目空间（Project Hub）插件。
 
+This release is for **macOS**.
+
 [中文](README.md) · English
 
 ---
@@ -22,10 +24,24 @@ In complex projects, a single conversation quickly grows noisy, while splitting 
 
 ---
 
+## Screenshots
+
+The screenshots use a sample project for updating a documentation site.
+
+### Project overview
+
+<img src="docs/images/project-overview.png" width="520" alt="Project overview with a coordinator, pinned specialist chats, and their roles">
+
+### Shared memory and project instructions
+
+![Shared memory on the left and project instructions on the right, both with workspace sync and a pinned files tab](docs/images/shared-context.png)
+
+---
+
 ## Installation
 
 ### Prerequisites
-- **Google Antigravity** desktop app
+- **Google Antigravity** desktop app on **macOS**
 - **Node.js 22.5 or later** (required for built-in `node:sqlite`)
 
 ### Install
