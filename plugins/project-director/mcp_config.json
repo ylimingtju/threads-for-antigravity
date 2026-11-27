@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "director": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/mcp_server.mjs"]
+    }
+  }
+}
